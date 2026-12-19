@@ -14,6 +14,8 @@ Ros2: Jazzy
 
   $ git clone https://github.com/tosa-no-onchan/rover_http_server.git  
   $ cd rover_http_server  
+  $ hostname -I  
+  注) 上記で表示される、ip を、Android SP の RoverControl で、指定します。  
   $ python3 rover_http_server.py --port 8080 --no-ros2  
   
 ### 3. 参照  
