@@ -16,4 +16,7 @@ Ros2: Jazzy
   $ cd rover_http_server  
   $ python3 rover_http_server.py --port 8080 --no-ros2  
   
+### 3. 参照  
+
+  [Android スマホを、インターネットのGateWay にする。](https://www.netosa.com/blog/2025/08/android-gateway.html)  
   
