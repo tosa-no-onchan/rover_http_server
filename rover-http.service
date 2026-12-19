@@ -1,0 +1,20 @@
+[Unit]
+Description=Rover HTTP Control Server for ROS2
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nishi
+Group=nishi
+#WorkingDirectory=/opt/rover
+Environment=PYTHONUNBUFFERED=1
+#Environment=ROS_DOMAIN_ID=0
+Environment=ROS_DOMAIN_ID=30
+# ROS2 のディストロに合わせて jazzy / humble / iron 等を書き換える
+ExecStart=/bin/bash -lc 'set -e; source /opt/ros/jazzy/setup.bash; [ -f /home/nishi/colcon_ws-jazzy/install/setup.bash ] && source /home/nishi/colcon_ws-jazzy/install/setup.bash; exec python3 /home/nishi/Documents/VisualStudio-python/rover_http_server/rover_http_server.py --host 0.0.0.0 --port 8080 --topic /mission_command'
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
