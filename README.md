@@ -6,4 +6,14 @@
   の、サーバー側のプログラムです。  
   上記と、セットで、動作させてみとうせ!!  
   
+#### 1. 開発環境  
+Ubuntu 24.04  
+Ros2: Jazzy  
 
+#### 2. ダウンロード と、Run  
+
+  $ git clone https://github.com/tosa-no-onchan/rover_http_server.git  
+  $ cd rover_http_server  
+  $ python3 rover_http_server.py --port 8080 --no-ros2  
+  
+  
